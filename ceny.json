@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-22T21:49:00Z",
   "foods": ["Mléko plnotučné 1l", "Máslo 250g", "Olej 1l"],
-  "stores": ["Albert", "Penny", "Tesco", "Billa", "Kaufland", "Lidl"],
+  "stores": ["Albert", "Billa", "Kaufland", "Lidl", "Penny", "Tesco"],
   "prices": {
     "Mléko plnotučné 1l": {
       "Penny": { "price": 16.9, "date": "22. 12. 2026", "note": "test" }
