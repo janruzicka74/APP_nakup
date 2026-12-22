@@ -1,31 +1,115 @@
 {
-  "updatedAt": "2026-12-22T21:57:00Z",
-  "foods": ["Mléko plnotučné 1l", "Máslo 250g", "Olej 1l"],
-  "stores": ["Albert", "Billa", "Kaufland", "Lidl", "Penny", "Tesco"],
+  "updatedAt": "2026-12-22T21:10:54.615Z",
+  "foods": [
+    "Coca Cola zero",
+    "Máslo 250g",
+    "Mléko plnotučné 1l",
+    "Olej 1l"
+  ],
+  "stores": [
+    "Albert",
+    "Billa",
+    "Kaufland",
+    "Lidl",
+    "Penny",
+    "Tesco"
+  ],
   "prices": {
-    "Mléko plnotučné 1l": {
-      "Albert": { "price": 19.9, "date": "22. 12. 2026", "note": "akce" },
-      "Billa": { "price": 21.9, "date": "22. 12. 2026", "note": "" },
-      "Kaufland": { "price": 18.9, "date": "22. 12. 2026", "note": "" },
-      "Lidl": { "price": 18.9, "date": "22. 12. 2026", "note": "" },
-      "Penny": { "price": 16.9, "date": "22. 12. 2026", "note": "test" },
-      "Tesco": { "price": 20.9, "date": "22. 12. 2026", "note": "" }
-    },
     "Máslo 250g": {
-      "Albert": { "price": 54.9, "date": "22. 12. 2026", "note": "" },
-      "Billa": { "price": 59.9, "date": "22. 12. 2026", "note": "" },
-      "Kaufland": { "price": 49.9, "date": "22. 12. 2026", "note": "akce" },
-      "Lidl": { "price": 52.9, "date": "22. 12. 2026", "note": "" },
-      "Penny": { "price": 51.9, "date": "22. 12. 2026", "note": "" },
-      "Tesco": { "price": 56.9, "date": "22. 12. 2026", "note": "" }
+      "Albert": {
+        "price": 54.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      },
+      "Billa": {
+        "price": 59.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      },
+      "Kaufland": {
+        "price": 49.9,
+        "date": "22. 12. 2026",
+        "note": "akce"
+      },
+      "Lidl": {
+        "price": 52.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      },
+      "Penny": {
+        "price": 51.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      },
+      "Tesco": {
+        "price": 56.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      }
+    },
+    "Mléko plnotučné 1l": {
+      "Albert": {
+        "price": 19.9,
+        "date": "22. 12. 2026",
+        "note": "akce"
+      },
+      "Billa": {
+        "price": 21.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      },
+      "Kaufland": {
+        "price": 18.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      },
+      "Lidl": {
+        "price": 18.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      },
+      "Penny": {
+        "price": 16.9,
+        "date": "22. 12. 2026",
+        "note": "test"
+      },
+      "Tesco": {
+        "price": 20.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      }
     },
     "Olej 1l": {
-      "Albert": { "price": 39.9, "date": "22. 12. 2026", "note": "" },
-      "Billa": { "price": 42.9, "date": "22. 12. 2026", "note": "" },
-      "Kaufland": { "price": 37.9, "date": "22. 12. 2026", "note": "" },
-      "Lidl": { "price": 38.9, "date": "22. 12. 2026", "note": "" },
-      "Penny": { "price": 36.9, "date": "22. 12. 2026", "note": "akce" },
-      "Tesco": { "price": 41.9, "date": "22. 12. 2026", "note": "" }
+      "Albert": {
+        "price": 39.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      },
+      "Billa": {
+        "price": 42.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      },
+      "Kaufland": {
+        "price": 37.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      },
+      "Lidl": {
+        "price": 38.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      },
+      "Penny": {
+        "price": 36.9,
+        "date": "22. 12. 2026",
+        "note": "akce"
+      },
+      "Tesco": {
+        "price": 41.9,
+        "date": "22. 12. 2026",
+        "note": ""
+      }
     }
   }
 }
